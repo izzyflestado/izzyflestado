@@ -10,7 +10,7 @@ Interests: Frontend Development · UI/UX Design · macOS Development · Graphics
 
 Design: Figma · Photoshop · Affinity
 
-[Portfolio](izzyfles.site) · [LinkedIn](https://www.linkedin.com/in/izzyflestado) · [Email](izzyflestado.ph@gmail.com)
+[Portfolio](https://izzyfles.site) · [LinkedIn](https://www.linkedin.com/in/izzyflestado) · [Email](mailto:izzyflestado.ph@gmail.com)
 
 <div align="center">
   <table border="0">
