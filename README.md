@@ -1,3 +1,15 @@
+# Hey, I'm Izzy.
+
+First-year Computer Science student at Ateneo de Davao University.
+
+I build apps and websites, design interfaces and graphics, and turn ideas into working products.
+
+**Interests:** Frontend Development · UI/UX Design · macOS Development · Graphics and Illustration
+
+**Design:** Figma · Photoshop · Affinity
+
+[Portfolio](https://izzyfles.site) · [LinkedIn](https://www.linkedin.com/in/izzyflestado/) · [Email](izzyflestado.ph@gmail.com)
+
 <div align="center">
   <table border="0">
     <tr>
