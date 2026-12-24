@@ -1,29 +1,27 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=f2f0ea&height=170&text=IZZY&fontColor=111111&fontSize=90&fontAlign=50&fontAlignY=52&desc=hey%2C%20i'm&descSize=22&descAlign=50&descAlignY=22" alt="hey, i'm IZZY" width="100%" />
+# Izzy Flestado
 
-### 📌 currently: working on x project
+**Developer • Designer • Computer Science @ Ateneo de Davao University**
 
-<table>
-<tr>
-<td width="50%" valign="top">
+Building apps and websites, and designing the interfaces and graphics that go with them.
 
-**YEAR ONE**
-
-computer science at Ateneo de Davao University
-
-</td>
-<td width="50%" valign="top">
-
-**DOUBLE LIFE**
-
-builds apps and websites, designs interfaces and graphics
-
-</td>
-</tr>
-</table>
+[Portfolio](https://izzyfles.site) • [LinkedIn](https://www.linkedin.com/in/izzyflestado) • [Email](mailto:izzyflestado.ph@gmail.com)
 
 </div>
+
+---
+
+## About
+
+| | |
+|:--|:--|
+| **Current** | Frontend Lead @ Ateneo AWS SBG |
+| **Work** | Software Developer, Personal Projects |
+| **Focus** | Frontend • UI/UX • macOS • Graphics and illustration |
+| **Based In** | Davao, Philippines |
+
+A first-year Computer Science student. I code, I draw, I design. I have co-founded startups, joined hackathons, and worked on projects that deepened my interest in tech.
 
 ```swift
 // Izzy.swift
@@ -37,34 +35,76 @@ struct Izzy: Developer, Designer {
 }
 ```
 
+---
+
+## Now
+
+- **Working on:** [x project]
+- **Studying:** Computer Science, year one
+- **Open to:** freelance development and design work
+
+---
+
+## Experience
+
+**Frontend Lead & Graphics (Nov 2026 - Present)**  
+Ateneo AWS SBG - Apex. Official AWS Student Builder Group of Ateneo de Davao University.
+
+**Project Manager & Graphics Lead (Jun 2026 - Present)**  
+BantayAni. Co-developed and led operations of an AI satellite crop-insurance startup, incubated by Ateneo's AddVentures and Tagum City's TBI.
+
+**Software Developer (Apr 2026 - Present)**  
+Personal Projects. Shipping apps and websites, and designing for numerous projects. 15+ projects, 3 macOS apps, 8 websites.
+
+**Project Manager & Graphics Lead (Apr 2026 - Present)**  
+Handuraw Software Solutions. Managed team operations, led graphic design, and helped with client outreach.
+
+**Project Manager & Graphics Lead (May 2026 - Oct 2026)**  
+Cara: Ride Hailing App. Co-founded a pedicab ride-hailing platform in Tagum City and handled branding and UI concepts.
+
+**Project Manager & Graphics Lead (Feb 2026 - Present)**  
+BetterTagum: City Portal. Coordinated a 13-person team adapting the open-source BetterGov project for Tagum City.
+
+---
+
+## Projects
+
+| # | Project | Summary | Stack | Year |
+|:-:|:--|:--|:--|:-:|
+| **01** | <img src="assets/logos/gitzy.png" width="32" height="32" alt="Gitzy logo" /> [Gitzy](https://github.com/izzyflestado/Gitzy) | macOS menu bar app for your Git workflow: shortcuts to open projects, GitHub profile, repos, and a branch widget | Swift, AppKit, GitHub API | 2026 |
+| **02** | <img src="assets/logos/musiczy.png" width="32" height="32" alt="Musiczy logo" /> [Musiczy](https://github.com/izzyflestado/Musiczy) | macOS music visualizer with synced lyrics, several styles, and a lock screen option | Swift | 2026 |
+| **03** | <img src="assets/logos/clocked.png" width="32" height="32" alt="Clocked logo" /> [Clocked](https://github.com/izzyflestado/Clocked) | Tiny macOS menu bar app that tracks time spent on each project | Swift, SwiftUI | 2026 |
+| **04** | <img src="assets/logos/zenith.png" width="32" height="32" alt="Zenith logo" /> Zenith | Rocketry tool that tests avionics hardware and software reliability with fault injection and benchmarking | Python, FastAPI, React, TypeScript | 2026 |
+| **05** | <img src="assets/logos/yani.png" width="32" height="32" alt="Yani logo" /> [Yani](http://yani-cafe-tagum.vercel.app/) | Website and branding concept for a cozy neighborhood café | Astro, Tailwind CSS, TypeScript | 2026 |
+| **06** | <img src="assets/logos/multi-mail.png" width="32" height="32" alt="Multi-Mail logo" /> [Multi-Mail](https://github.com/izzyflestado/Multi-Mail) | Browser extension that opens Gmail in separate tabs for your chosen Google accounts | TypeScript, React, Vite | 2026 |
+| **07** | <img src="assets/logos/ateneo-clubs.png" width="32" height="32" alt="Ateneo Clubs logo" /> [Ateneo Clubs](https://addu-clubs.vercel.app/) | Directory of Ateneo de Davao's clubs and organizations | Next.js, TypeScript, Tailwind CSS | 2026 |
+
+---
+
+## Recognition
+
+- **2nd Runner-Up, National Qualifier** • AWS Innovation Cup Hackathon, UP Mindanao (Jun 2026)
+- **3rd Place** • DOST Startup Pitching Competition, Davao Region (Oct 2026)
+- **5th Place** • DEVCON Subay Hackathon, University of Mindanao (Oct 2026)
+- **10th Place** • PSITE IT Olympiad Pitching Competition, Davao Region (Oct 2026)
+- **4th Place** • Philippine Statistics Quiz, Ateneo eliminations (Sep 2026)
+
+---
+
+## Tech
+
 <div align="center">
 
-<img src="https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white" alt="Swift" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white" alt="Astro" />
-<br/>
-<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
-<img src="https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white" alt="Photoshop" />
-<img src="https://img.shields.io/badge/Affinity-1B72BE?style=for-the-badge&logo=affinitydesigner&logoColor=white" alt="Affinity" />
-
-[Portfolio](https://izzyfles.site) · [LinkedIn](https://www.linkedin.com/in/izzyflestado) · [Email](mailto:izzyflestado.ph@gmail.com)
+<img src="https://skillicons.dev/icons?i=swift,py,ts,astro,react,nextjs,figma,ps,git,vscode,xcode,aws,vercel,supabase&perline=7" alt="Tech stack" />
 
 </div>
 
-### projects
+Design tools: Figma, Photoshop, Affinity
 
-| # | | project | what it does | year |
-|:-:|:-:|:--|:--|:-:|
-| 1 | <img src="assets/logos/gitzy.png" width="32" height="32" alt="Gitzy logo" /> | **[Gitzy](https://github.com/izzyflestado/Gitzy)** | macOS menu bar app for your Git workflow: shortcuts to open projects, GitHub profile, repos, and a branch widget | 2026 |
-| 2 | <img src="assets/logos/musiczy.png" width="32" height="32" alt="Musiczy logo" /> | **[Musiczy](https://github.com/izzyflestado/Musiczy)** | macOS music visualizer with synced lyrics, several styles, and a lock screen option | 2026 |
-| 3 | <img src="assets/logos/clocked.png" width="32" height="32" alt="Clocked logo" /> | **[Clocked](https://github.com/izzyflestado/Clocked)** | tiny macOS menu bar app that tracks time spent on each project | 2026 |
-| 4 | <img src="assets/logos/zenith.png" width="32" height="32" alt="Zenith logo" /> | **Zenith** | rocketry tool that tests avionics hardware and software reliability with fault injection and benchmarking | 2026 |
-| 5 | <img src="assets/logos/yani.png" width="32" height="32" alt="Yani logo" /> | **[Yani](http://yani-cafe-tagum.vercel.app/)** | website and branding concept for a cozy neighborhood café | 2026 |
-| 6 | <img src="assets/logos/multi-mail.png" width="32" height="32" alt="Multi-Mail logo" /> | **[Multi-Mail](https://github.com/izzyflestado/Multi-Mail)** | browser extension that opens Gmail in separate tabs for your chosen Google accounts | 2026 |
-| 7 | <img src="assets/logos/ateneo-clubs.png" width="32" height="32" alt="Ateneo Clubs logo" /> | **[Ateneo Clubs](https://addu-clubs.vercel.app/)** | directory of Ateneo de Davao's clubs and organizations | 2026 |
+---
 
-<br/>
+## GitHub
+
 <div align="center">
 <table border="0">
 <tr>
@@ -78,4 +118,12 @@ struct Izzy: Developer, Designer {
 </td>
 </tr>
 </table>
+</div>
+
+---
+
+<div align="center">
+
+[Portfolio](https://izzyfles.site) • [LinkedIn](https://www.linkedin.com/in/izzyflestado) • [izzyflestado.ph@gmail.com](mailto:izzyflestado.ph@gmail.com)
+
 </div>
