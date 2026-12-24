@@ -36,15 +36,15 @@ BantayAni. Co-developed and led operations of an AI satellite crop-insurance sta
 
 ## Projects
 
-| # | | Summary | Stack |
-|:-:|:--|:--|:--|
-| **01** | <a href="https://www.izzyfles.site/projects/zenith"><img src="assets/logos/zenith.png" width="48" height="48" alt="Zenith logo" /></a> | **[Zenith](https://www.izzyfles.site/projects/zenith)**: Rocketry tool that tests avionics hardware and software reliability with fault injection and benchmarking. | Python, FastAPI, SQLite, React, TypeScript, Tailwind CSS |
-| **02** | <a href="https://github.com/izzyflestado/Gitzy"><img src="assets/logos/gitzy.png" width="48" height="48" alt="Gitzy logo" /></a> | **[Gitzy](https://github.com/izzyflestado/Gitzy)**: macOS menu bar app for your Git workflow, with shortcuts to open projects, your GitHub profile and repos, and a branch widget. | Swift, SwiftUI, AppKit, GitHub API |
-| **03** | <a href="https://github.com/izzyflestado/Musiczy"><img src="assets/logos/musiczy.png" width="48" height="48" alt="Musiczy logo" /></a> | **[Musiczy](https://github.com/izzyflestado/Musiczy)**: macOS music visualizer with synced lyrics, several styles, and a lock screen option. | Swift, SwiftUI, AppKit, AVFoundation, LRCLIB API |
-| **04** | <a href="https://github.com/izzyflestado/Clocked"><img src="assets/logos/clocked.png" width="48" height="48" alt="Clocked logo" /></a> | **[Clocked](https://github.com/izzyflestado/Clocked)**: Tiny macOS menu bar app that tracks time spent on each project. | Swift, SwiftUI, SwiftData, Swift Charts, AppKit |
-| **05** | <a href="https://www.izzyfles.site/projects/yani"><img src="assets/logos/yani.png" width="48" height="48" alt="Yani logo" /></a> | **[Yani](http://yani-cafe-tagum.vercel.app/)**: Website and branding concept for a cozy neighborhood café. | Astro, TypeScript, Tailwind CSS, Vercel |
-| **06** | <a href="https://github.com/izzyflestado/Ateneo-de-Davao-University-Clubs-List"><img src="assets/logos/ateneo-clubs.png" width="48" height="48" alt="Ateneo Clubs logo" /></a> | **[Ateneo Clubs](https://addu-clubs.vercel.app/)**: Directory of Ateneo de Davao's clubs and organizations. | Next.js, React, TypeScript, Tailwind CSS, Framer Motion |
-| **07** | <a href="https://github.com/izzyflestado/Multi-Mail"><img src="assets/logos/multi-mail.png" width="48" height="48" alt="Multi-Mail logo" /></a> | **[Multi-Mail](https://github.com/izzyflestado/Multi-Mail)**: Browser extension that opens Gmail in separate tabs for your chosen Google accounts. | TypeScript, React, Vite, Chrome Extension (Manifest V3) |
+| | Summary | Stack |
+|:-:|:--|:--|
+| <a href="https://www.izzyfles.site/projects/zenith"><img src="assets/logos/zenith.png" width="48" height="48" alt="Zenith logo" /></a> | **[Zenith](https://www.izzyfles.site/projects/zenith)**: Rocketry tool that tests avionics hardware and software reliability with fault injection and benchmarking. | Python, FastAPI, SQLite, React, TypeScript, Tailwind CSS |
+| <a href="https://github.com/izzyflestado/Gitzy"><img src="assets/logos/gitzy.png" width="48" height="48" alt="Gitzy logo" /></a> | **[Gitzy](https://github.com/izzyflestado/Gitzy)**: macOS menu bar app for your Git workflow, with shortcuts to open projects, your GitHub profile and repos, and a branch widget. | Swift, SwiftUI, AppKit, GitHub API |
+| <a href="https://github.com/izzyflestado/Musiczy"><img src="assets/logos/musiczy.png" width="48" height="48" alt="Musiczy logo" /></a> | **[Musiczy](https://github.com/izzyflestado/Musiczy)**: macOS music visualizer with synced lyrics, several styles, and a lock screen option. | Swift, SwiftUI, AppKit, AVFoundation, LRCLIB API |
+| <a href="https://github.com/izzyflestado/Clocked"><img src="assets/logos/clocked.png" width="48" height="48" alt="Clocked logo" /></a> | **[Clocked](https://github.com/izzyflestado/Clocked)**: Tiny macOS menu bar app that tracks time spent on each project. | Swift, SwiftUI, SwiftData, Swift Charts, AppKit |
+| <a href="https://www.izzyfles.site/projects/yani"><img src="assets/logos/yani.png" width="48" height="48" alt="Yani logo" /></a> | **[Yani](http://yani-cafe-tagum.vercel.app/)**: Website and branding concept for a cozy neighborhood café. | Astro, TypeScript, Tailwind CSS, Vercel |
+| <a href="https://github.com/izzyflestado/Ateneo-de-Davao-University-Clubs-List"><img src="assets/logos/ateneo-clubs.png" width="48" height="48" alt="Ateneo Clubs logo" /></a> | **[Ateneo Clubs](https://addu-clubs.vercel.app/)**: Directory of Ateneo de Davao's clubs and organizations. | Next.js, React, TypeScript, Tailwind CSS, Framer Motion |
+| <a href="https://github.com/izzyflestado/Multi-Mail"><img src="assets/logos/multi-mail.png" width="48" height="48" alt="Multi-Mail logo" /></a> | **[Multi-Mail](https://github.com/izzyflestado/Multi-Mail)**: Browser extension that opens Gmail in separate tabs for your chosen Google accounts. | TypeScript, React, Vite, Chrome Extension (Manifest V3) |
 
 ## Recognition
 
