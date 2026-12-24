@@ -12,11 +12,11 @@ Building apps and websites, and designing the interfaces and graphics that go wi
 
 ## About
 
-| | |
-|:--|:--|
-| **Current** | Frontend Lead @ Ateneo AWS SBG |
-| **Focus** | Frontend • macOS • Graphics and illustration • UI/UX |
-| **Based In** | Davao, Philippines |
+<table>
+<tr><td><b>Current</b></td><td>Frontend Lead @ Ateneo AWS SBG</td></tr>
+<tr><td><b>Focus</b></td><td>Frontend • macOS • Graphics and illustration • UI/UX</td></tr>
+<tr><td><b>Based In</b></td><td>Davao, Philippines</td></tr>
+</table>
 
 A first-year Computer Science student. I code, I draw, I design. I have co-founded startups, joined hackathons, and worked on projects that deepened my interest in tech.
 
@@ -35,7 +35,7 @@ A first-year Computer Science student. I code, I draw, I design. I have co-found
 
 ## Projects
 
-| | Summary | Stack |
+| Logo | Summary | Stack |
 |:-:|:--|:--|
 | <a href="https://www.izzyfles.site/projects/zenith"><img src="assets/logos/zenith.png" width="64" height="64" alt="Zenith logo" /></a> | **[Zenith](https://www.izzyfles.site/projects/zenith)**: Rocketry tool that tests avionics hardware and software reliability with fault injection and benchmarking. | Python, FastAPI, SQLite, React, TypeScript, Tailwind CSS |
 | <a href="https://github.com/izzyflestado/Gitzy"><img src="assets/logos/gitzy.png" width="64" height="64" alt="Gitzy logo" /></a> | **[Gitzy](https://github.com/izzyflestado/Gitzy)**: macOS menu bar app for your Git workflow, with shortcuts to open projects, your GitHub profile and repos, and a branch widget. | Swift, SwiftUI, AppKit, GitHub API |
@@ -75,6 +75,6 @@ A first-year Computer Science student. I code, I draw, I design. I have co-found
 
 <a href="https://git.io/streak-stats"><picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=izzyflestado&theme=transparent&background=00000000&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true&card_width=250&card_height=100&hide_current_streak=true&hide_longest_streak=true"><source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=izzyflestado&theme=transparent&background=00000000&ring=24292f&fire=24292f&currStreakNum=24292f&sideNums=24292f&currStreakLabel=24292f&sideLabels=24292f&dates=24292f&hide_border=true&card_width=250&card_height=100&hide_current_streak=true&hide_longest_streak=true"><img src="https://streak-stats.demolab.com?user=izzyflestado&theme=transparent&background=00000000&ring=24292f&fire=24292f&currStreakNum=24292f&sideNums=24292f&currStreakLabel=24292f&sideLabels=24292f&dates=24292f&hide_border=true&card_width=250&card_height=100&hide_current_streak=true&hide_longest_streak=true" width="240" align="middle" alt="GitHub Streak" /></picture></a>
 <a href="https://git.io/streak-stats"><picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=izzyflestado&theme=transparent&background=00000000&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true&card_width=250&card_height=100&hide_total_contributions=true&hide_longest_streak=true&cb=41"><source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=izzyflestado&theme=transparent&background=00000000&ring=24292f&fire=24292f&currStreakNum=24292f&sideNums=24292f&currStreakLabel=24292f&sideLabels=24292f&dates=24292f&hide_border=true&card_width=250&card_height=100&hide_total_contributions=true&hide_longest_streak=true&cb=41"><img src="https://streak-stats.demolab.com?user=izzyflestado&theme=transparent&background=00000000&ring=24292f&fire=24292f&currStreakNum=24292f&sideNums=24292f&currStreakLabel=24292f&sideLabels=24292f&dates=24292f&hide_border=true&card_width=250&card_height=100&hide_total_contributions=true&hide_longest_streak=true&cb=41" width="215" align="middle" alt="GitHub Streak" /></picture></a>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs?username=izzyflestado&langs_count=3&theme=transparent&title_color=ffffff&text_color=ffffff&bg_color=00000000&hide_border=true&card_width=450"><source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs?username=izzyflestado&langs_count=3&theme=transparent&title_color=24292f&text_color=24292f&bg_color=00000000&hide_border=true&card_width=450"><img src="https://github-stats-extended.vercel.app/api/top-langs?username=izzyflestado&langs_count=3&theme=transparent&title_color=24292f&text_color=24292f&bg_color=00000000&hide_border=true&card_width=450" width="290" align="middle" alt="Top Languages" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs?username=izzyflestado&langs_count=3&theme=transparent&title_color=ffffff&text_color=ffffff&bg_color=00000000&hide_border=true&card_width=450"><source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs?username=izzyflestado&langs_count=3&theme=transparent&title_color=24292f&text_color=24292f&bg_color=00000000&hide_border=true&card_width=450"><img src="https://github-stats-extended.vercel.app/api/top-langs?username=izzyflestado&langs_count=3&theme=transparent&title_color=24292f&text_color=24292f&bg_color=00000000&hide_border=true&card_width=450" width="310" align="middle" alt="Top Languages" /></picture>
 
 </div>
