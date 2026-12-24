@@ -6,7 +6,7 @@
 
 Building apps and websites, and designing the interfaces and graphics that go with them.
 
-[Portfolio](https://izzyfles.site) • [LinkedIn](https://www.linkedin.com/in/izzyflestado) • [Email](mailto:izzyflestado.ph@gmail.com)
+<a href="https://izzyfles.site"><img src="https://img.shields.io/badge/Portfolio-111111?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a> <a href="https://www.linkedin.com/in/izzyflestado"><img src="https://img.shields.io/badge/LinkedIn-111111?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B" alt="LinkedIn" /></a> <a href="mailto:izzyflestado.ph@gmail.com"><img src="https://img.shields.io/badge/Email-111111?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
 
@@ -39,8 +39,8 @@ struct Izzy: Developer, Designer {
 
 ## Now
 
-- **Working on:** [x project]
-- **Studying:** Computer Science, year one
+- **Working on:** AWS SBG Apex website
+- **Studying:** Computer Science, 1st year
 - **Open to:** freelance development and design work
 
 ---
@@ -53,31 +53,19 @@ Ateneo AWS SBG - Apex. Official AWS Student Builder Group of Ateneo de Davao Uni
 **Project Manager & Graphics Lead (Jun 2026 - Present)**  
 BantayAni. Co-developed and led operations of an AI satellite crop-insurance startup, incubated by Ateneo's AddVentures and Tagum City's TBI.
 
-**Software Developer (Apr 2026 - Present)**  
-Personal Projects. Shipping apps and websites, and designing for numerous projects. 15+ projects, 3 macOS apps, 8 websites.
-
-**Project Manager & Graphics Lead (Apr 2026 - Present)**  
-Handuraw Software Solutions. Managed team operations, led graphic design, and helped with client outreach.
-
-**Project Manager & Graphics Lead (May 2026 - Oct 2026)**  
-Cara: Ride Hailing App. Co-founded a pedicab ride-hailing platform in Tagum City and handled branding and UI concepts.
-
-**Project Manager & Graphics Lead (Feb 2026 - Present)**  
-BetterTagum: City Portal. Coordinated a 13-person team adapting the open-source BetterGov project for Tagum City.
-
 ---
 
 ## Projects
 
 | # | Project | Summary | Stack | Year |
 |:-:|:--|:--|:--|:-:|
-| **01** | <img src="assets/logos/gitzy.png" width="32" height="32" alt="Gitzy logo" /> [Gitzy](https://github.com/izzyflestado/Gitzy) | macOS menu bar app for your Git workflow: shortcuts to open projects, GitHub profile, repos, and a branch widget | Swift, AppKit, GitHub API | 2026 |
-| **02** | <img src="assets/logos/musiczy.png" width="32" height="32" alt="Musiczy logo" /> [Musiczy](https://github.com/izzyflestado/Musiczy) | macOS music visualizer with synced lyrics, several styles, and a lock screen option | Swift | 2026 |
-| **03** | <img src="assets/logos/clocked.png" width="32" height="32" alt="Clocked logo" /> [Clocked](https://github.com/izzyflestado/Clocked) | Tiny macOS menu bar app that tracks time spent on each project | Swift, SwiftUI | 2026 |
-| **04** | <img src="assets/logos/zenith.png" width="32" height="32" alt="Zenith logo" /> Zenith | Rocketry tool that tests avionics hardware and software reliability with fault injection and benchmarking | Python, FastAPI, React, TypeScript | 2026 |
+| **01** | <img src="assets/logos/zenith.png" width="32" height="32" alt="Zenith logo" /> Zenith | Rocketry tool that tests avionics hardware and software reliability with fault injection and benchmarking | Python, FastAPI, React, TypeScript | 2026 |
+| **02** | <img src="assets/logos/gitzy.png" width="32" height="32" alt="Gitzy logo" /> [Gitzy](https://github.com/izzyflestado/Gitzy) | macOS menu bar app for your Git workflow: shortcuts to open projects, GitHub profile, repos, and a branch widget | Swift, AppKit, GitHub API | 2026 |
+| **03** | <img src="assets/logos/musiczy.png" width="32" height="32" alt="Musiczy logo" /> [Musiczy](https://github.com/izzyflestado/Musiczy) | macOS music visualizer with synced lyrics, several styles, and a lock screen option | Swift | 2026 |
+| **04** | <img src="assets/logos/clocked.png" width="32" height="32" alt="Clocked logo" /> [Clocked](https://github.com/izzyflestado/Clocked) | Tiny macOS menu bar app that tracks time spent on each project | Swift, SwiftUI | 2026 |
 | **05** | <img src="assets/logos/yani.png" width="32" height="32" alt="Yani logo" /> [Yani](http://yani-cafe-tagum.vercel.app/) | Website and branding concept for a cozy neighborhood café | Astro, Tailwind CSS, TypeScript | 2026 |
-| **06** | <img src="assets/logos/multi-mail.png" width="32" height="32" alt="Multi-Mail logo" /> [Multi-Mail](https://github.com/izzyflestado/Multi-Mail) | Browser extension that opens Gmail in separate tabs for your chosen Google accounts | TypeScript, React, Vite | 2026 |
-| **07** | <img src="assets/logos/ateneo-clubs.png" width="32" height="32" alt="Ateneo Clubs logo" /> [Ateneo Clubs](https://addu-clubs.vercel.app/) | Directory of Ateneo de Davao's clubs and organizations | Next.js, TypeScript, Tailwind CSS | 2026 |
+| **06** | <img src="assets/logos/ateneo-clubs.png" width="32" height="32" alt="Ateneo Clubs logo" /> [Ateneo Clubs](https://addu-clubs.vercel.app/) | Directory of Ateneo de Davao's clubs and organizations | Next.js, TypeScript, Tailwind CSS | 2026 |
+| **07** | <img src="assets/logos/multi-mail.png" width="32" height="32" alt="Multi-Mail logo" /> [Multi-Mail](https://github.com/izzyflestado/Multi-Mail) | Browser extension that opens Gmail in separate tabs for your chosen Google accounts | TypeScript, React, Vite | 2026 |
 
 ---
 
@@ -95,11 +83,17 @@ BetterTagum: City Portal. Coordinated a 13-person team adapting the open-source 
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=swift,py,ts,astro,react,nextjs,figma,ps,git,vscode,xcode,aws,vercel,supabase&perline=7" alt="Tech stack" />
+<img src="https://skillicons.dev/icons?i=swift,py,ts,js,html,css,react,nextjs,astro,figma,ps,git,github,vscode,aws,vercel,supabase&perline=9" alt="Tech stack" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/Xcode-111111?style=flat-square&logo=xcode&logoColor=white" alt="Xcode" />
+<img src="https://img.shields.io/badge/Kiro-111111?style=flat-square&logoColor=white" alt="Kiro" />
+<img src="https://img.shields.io/badge/Affinity-111111?style=flat-square&logoColor=white" alt="Affinity" />
+<img src="https://img.shields.io/badge/Canva-111111?style=flat-square&logoColor=white" alt="Canva" />
+<img src="https://img.shields.io/badge/Krita-111111?style=flat-square&logo=krita&logoColor=white" alt="Krita" />
 
 </div>
-
-Design tools: Figma, Photoshop, Affinity
 
 ---
 
@@ -124,6 +118,6 @@ Design tools: Figma, Photoshop, Affinity
 
 <div align="center">
 
-[Portfolio](https://izzyfles.site) • [LinkedIn](https://www.linkedin.com/in/izzyflestado) • [izzyflestado.ph@gmail.com](mailto:izzyflestado.ph@gmail.com)
+<a href="https://izzyfles.site"><img src="https://img.shields.io/badge/Portfolio-111111?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a> <a href="https://www.linkedin.com/in/izzyflestado"><img src="https://img.shields.io/badge/LinkedIn-111111?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B" alt="LinkedIn" /></a> <a href="mailto:izzyflestado.ph@gmail.com"><img src="https://img.shields.io/badge/Email-111111?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
