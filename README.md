@@ -57,7 +57,9 @@ A first-year Computer Science student. I code, I draw, I design. I have co-found
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=swift,py,aws,ps,figma,ts,js,html,css,react,nextjs,astro,vite,tailwind,fastapi,sqlite,git,github,vscode,vercel,supabase&perline=11" width="100%" alt="Tech stack" />
+<img src="https://skillicons.dev/icons?i=swift,py,aws,ps,figma,ts,js,html,css,react,nextjs,astro,vite,tailwind&perline=14" width="100%" alt="Languages, frameworks and design tools" />
+<br/>
+<img src="https://skillicons.dev/icons?i=fastapi,sqlite,git,github,vscode,vercel,supabase&perline=7" width="50%" alt="Data, cloud and dev tools" />
 
 <br/>
 
