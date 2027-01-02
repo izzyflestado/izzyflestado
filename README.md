@@ -22,7 +22,7 @@ A first-year Computer Science student. I code, I draw, I design. I have co-found
 
 ## Now
 
-- **Working on:** AWS SBG Apex website
+- **Working on:** AWS SBG Apex website and Beadle Buddy
 - **Studying:** Computer Science, 1st year
 - **Open to:** freelance development and design work
 
